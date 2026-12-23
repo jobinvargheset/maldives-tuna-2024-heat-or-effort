@@ -1,0 +1,53 @@
+{
+ "catch_editions_max_rel_diff": 0.0,
+ "catch_year_months": 180,
+ "catch_repeated_years": [],
+ "oisst_months": 421,
+ "oisst_first_last": [
+  "1991-1",
+  "2026-1"
+ ],
+ "oisst_grid": [
+  -1.875,
+  8.125,
+  71.125,
+  76.125,
+  41,
+  21
+ ],
+ "monthly_missing": {
+  "year": 0,
+  "month": 0,
+  "t": 0,
+  "sst": 0,
+  "ssta": 0,
+  "crw_ssta": 0,
+  "dhw_max": 0,
+  "oni": 0,
+  "dmi": 0
+ },
+ "iotc_quarters": 124,
+ "iotc_span": [
+  1995,
+  2025
+ ],
+ "atoll_rows": 147,
+ "atoll_years": [
+  2017,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "atoll_plus_male_catch_by_year": {
+  "2017": 140592.5,
+  "2020": 148465.8,
+  "2021": 144506.8,
+  "2022": 154799.0,
+  "2023": 160467.5,
+  "2024": 107651.2,
+  "2025": 150128.8
+ }
+}

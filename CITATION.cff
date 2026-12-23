@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for: Heat or effort? Testing the explanation for the 2024 collapse of the Maldivian tuna catch with government statistics and ocean data"
+type: software
+license: MIT
+version: "1.0.0"
+authors:
+  - family-names: "Varghese"
+    given-names: "Jobin"
+    orcid: "https://orcid.org/0000-0001-6770-6014"
+    affiliation: "Villa College"
+repository-code: "https://github.com/jobinvargheset/maldives-tuna-2024-heat-or-effort"
+keywords:
+  - "tuna fisheries"
+  - "skipjack tuna"
+  - "pole-and-line"
+  - "sea surface temperature"
+  - "marine heatwave"
+  - "fishing effort"
+  - "Maldives"

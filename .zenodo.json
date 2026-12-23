@@ -1,0 +1,24 @@
+{
+  "upload_type": "software",
+  "title": "Code for: Heat or effort? Testing the explanation for the 2024 collapse of the Maldivian tuna catch with government statistics and ocean data",
+  "description": "Code, design frozen on 18 December 2026, processed data, result tables and figures of a study that tests whether ocean heat explains the 2024 fall in the Maldivian tuna catch. It covers the planned tests (monthly catch, catch-rate index, prediction of 2024, gear and atoll comparisons) and the exploratory checks added later. NOAA input files are included. The Statistical Yearbook of Maldives tables are not redistributed.",
+  "creators": [
+    {
+      "name": "Varghese, Jobin",
+      "affiliation": "Villa College",
+      "orcid": "0000-0001-6770-6014"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "tuna fisheries",
+    "skipjack tuna",
+    "pole-and-line",
+    "sea surface temperature",
+    "marine heatwave",
+    "fishing effort",
+    "Maldives"
+  ],
+  "language": "eng"
+}
