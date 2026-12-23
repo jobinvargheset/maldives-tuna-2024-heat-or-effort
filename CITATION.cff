@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
 title: "Code for: Heat or effort? Testing the explanation for the 2024 collapse of the Maldivian tuna catch with government statistics and ocean data"
+doi: 10.5281/zenodo.25579444
 type: software
 license: MIT
 version: "1.0.0"

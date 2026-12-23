@@ -1,5 +1,7 @@
 # Heat or effort? The 2024 collapse of the Maldivian tuna catch
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25579444.svg)](https://doi.org/10.5281/zenodo.25579444)
+
 Code, processed data and results for the manuscript by Jobin Varghese (Villa College).
 
 ## Contents
